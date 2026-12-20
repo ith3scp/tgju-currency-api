@@ -1,0 +1,21 @@
+# List of currencies to scrape from https://www.tgju.org
+#
+# For each entry:
+#   code: the code you want to see in the API (your choice)
+#   slug: the last part of the tgju.org profile URL
+#         e.g. for https://www.tgju.org/profile/price_dollar_rl -> price_dollar_rl
+#   name: (optional) fallback display name, the real name is scraped from the page
+#
+# To add a new currency, open its page on tgju.org, copy the slug from the URL
+# and add a new entry here. The app picks it up on the next restart.
+
+currencies:
+  - code: USD
+    slug: price_dollar_rl
+    name: دلار
+  - code: EUR
+    slug: price_eur
+    name: یورو
+  - code: AED
+    slug: price_aed
+    name: درهم امارات
